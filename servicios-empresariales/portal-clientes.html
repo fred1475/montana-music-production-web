@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="robots" content="index,follow"><meta name="description" content="Portal de clientes Montana Empresas Oficiales. Consulta y descarga tu expediente individual mediante acceso privado autorizado.">
+<title>Portal de clientes | Montana Empresas Oficiales</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Montserrat:wght@400;500;600;700&display=swap');
+:root{--gold:#eac079;--red:#e01b26;--muted:#b9aca2;--line:#473529}*{box-sizing:border-box}
+body{margin:0;background:#080808;color:#f5ede4;font-family:Montserrat,Arial,sans-serif;line-height:1.65}
+a{color:var(--gold)}.wrap{width:min(1080px,92%);margin:auto}
+header{background:#090909;border-bottom:1px solid var(--line);padding:18px 0}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:15px}
+.brand{text-decoration:none;color:var(--gold);font:800 22px 'Barlow Condensed',sans-serif;letter-spacing:.12em}
+.home{font-size:13px;text-decoration:none}
+.hero{padding:86px 0 76px;text-align:center;background:radial-gradient(ellipse at 50% 20%,#47231788,transparent 65%)}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font:700 14px 'Barlow Condensed',sans-serif}
+h1,h2,h3{font-family:'Barlow Condensed',Impact,sans-serif;line-height:1.1;text-transform:uppercase}
+h1{font-size:clamp(44px,8vw,88px);margin:16px 0;color:var(--gold)}
+h2{font-size:clamp(30px,4vw,44px);margin:0 0 18px}h3{font-size:25px}
+.lead{max-width:690px;margin:0 auto 24px;color:#e0d2c5}
+.date{display:inline-block;padding:9px 17px;border:1px solid #7b5133;color:var(--gold);font-weight:700;margin:12px 0 24px}
+.btn{display:inline-block;border:1px solid var(--red);background:#891319;color:#fff;text-decoration:none;padding:13px 25px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;border-radius:3px}
+.btn:hover,.btn:focus-visible{background:#b12129}.section{padding:60px 0;border-top:1px solid #2b201c}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.panel{padding:27px;background:#151110;border:1px solid #57402e;border-radius:8px}
+.panel p,.muted{color:#cfc0b4}.price{font:900 70px 'Barlow Condensed',sans-serif;color:var(--gold);line-height:1}
+table{width:100%;border-collapse:collapse}td{border-bottom:1px solid #49352a;padding:13px 0}td:last-child{text-align:right;font-weight:700}
+strong{color:#f7e5d1}.fine{font-size:12px;color:#c4b6aa}
+.form-wrap{max-width:720px;margin:auto}.field{display:flex;flex-direction:column;gap:7px;margin-bottom:18px}
+label{font-weight:700;font-size:13px}input,select,textarea{width:100%;border:1px solid #886949;border-radius:4px;background:#100e0c;color:#fff;padding:13px;font:inherit;font-size:15px}
+textarea{min-height:110px}input:focus,select:focus,textarea:focus{outline:2px solid var(--gold)}
+small{display:block;color:#cbbcaf}footer{padding:28px 0;border-top:1px solid var(--line);text-align:center;font-size:12px;color:#a9998d}
+@media(max-width:720px){.grid{grid-template-columns:1fr}.hero{padding:55px 0}.section{padding:40px 0}header .wrap{flex-direction:column}}
+
+/* Corporate service presentation */
+:focus-visible{outline:3px solid var(--gold);outline-offset:4px} .corp-nav{display:flex;gap:20px;flex-wrap:wrap;align-items:center}.corp-nav a{text-decoration:none;font-size:13px;font-weight:700} .corp-nav a:hover{text-decoration:underline}.section-head{max-width:690px;margin-bottom:25px}.section-head p{color:#cfc0b4}.steps{counter-reset:step;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.step{position:relative;padding:26px;border:1px solid #5e4835;background:linear-gradient(145deg,#211913,#100d0b);border-radius:8px}.step::before{counter-increment:step;content:'0' counter(step);display:block;color:var(--gold);font:800 36px 'Barlow Condensed',sans-serif}.step h3{margin:8px 0 12px}.step p{color:#cfc0b4;font-size:14px}.faq details{background:#161210;border:1px solid #53402f;border-radius:6px;margin:12px 0;padding:18px 22px}.faq summary{cursor:pointer;color:#f4dbb8;font-weight:700}.faq p{color:#d2c4b8;margin:14px 0 2px}.trustline{border-left:3px solid var(--gold);padding-left:18px;color:#dbcfc2}.date{line-height:1.7}.eyebrow{font-weight:700}.notice{padding:18px;border:1px solid var(--gold);background:#231510;color:#f7e5d1;border-radius:6px;margin:24px 0}.service-links{display:flex;gap:15px;flex-wrap:wrap}.result[hidden]{display:none}.result textarea{min-height:220px}.btn.secondary{background:transparent;border-color:var(--gold);color:var(--gold)}.form-actions{display:flex;gap:12px;flex-wrap:wrap}.form-actions a,.form-actions button{font:inherit;font-weight:700;cursor:pointer}.service-label{color:var(--gold);font-weight:700}@media(max-width:720px){.corp-nav{justify-content:center}.steps{grid-template-columns:1fr}.step{padding:20px}}
+
+.hero{padding:64px 0 55px}.brand-row{display:flex;align-items:center;gap:12px}.brand-row img{width:40px;height:40px;border-radius:6px;object-fit:cover}.portal-status{display:inline-flex;align-items:center;gap:9px;border:1px solid #7b5133;color:var(--gold);padding:9px 16px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}.portal-status span{color:#a6ddb8}.access-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:22px}.portal-access{background:linear-gradient(140deg,#221711,#151110);border-color:#a58045}.portal-access h2{margin-top:12px}.portal-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.portal-actions .btn{font-size:13px}.portal-link label{display:block;margin-bottom:8px}.portal-link input{margin-bottom:12px}.doc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.doc-item{min-height:148px;padding:22px;background:#151110;border:1px solid #57402e;border-radius:8px}.doc-item span{font:800 15px 'Barlow Condensed',sans-serif;color:var(--gold);letter-spacing:.15em}.doc-item h3{margin:8px 0}.doc-item p{font-size:14px;color:#cfc0b4;margin:0}.notice{max-width:760px;margin:24px auto 0}.help{line-height:1.7}.help li{margin:8px 0}.btn:disabled{opacity:.55;cursor:not-allowed}.msg{font-size:14px;color:#f3c77c;min-height:1.5em}.download-note{margin-top:18px;color:#cfc0b4;font-size:13px}.field input{min-width:0}.btn.secondary:hover{background:#3c2415} @media(max-width:760px){.access-grid,.doc-grid{grid-template-columns:1fr}.portal-actions .btn{width:100%;text-align:center}.hero{padding:45px 0}.panel{padding:20px}.notice{font-size:14px}} 
+</style></head><body>
+<header><div class="wrap"><a class="brand brand-row" href="../"><img src="../emblem.jpg" alt="">MONTANA MUSIC PRODUCTION</a><nav class="corp-nav" aria-label="Navegación"><a href="./">Servicios</a><a href="guia-clientes.html">Guía</a><a href="privacidad.html">Privacidad</a><a href="../">← Inicio</a></nav></div></header>
+<main><section class="hero"><div class="wrap"><div class="portal-status"><span aria-hidden="true">●</span> ACCESO INDIVIDUAL Y RESTRINGIDO</div><p class="eyebrow">Montana Empresas Oficiales · Atención empresarial</p><h1>Portal de clientes</h1><p class="lead">Consulta tu expediente y descarga tus cotizaciones, contratos, facturas, comprobantes y certificados, cuando estén disponibles. Tus documentos son privados.</p><div class="notice"><strong>Apertura oficial: 7 de enero de 2027.</strong><br>Las preaplicaciones son gratuitas. Habilitaremos el acceso individual tras revisar y aprobar cada solicitud. No hay cobros, depósitos ni adelantos.</div></div></section>
+<section class="section" id="acceso"><div class="wrap"><div class="access-grid">
+<article class="panel portal-access"><p class="eyebrow">Acceso seguro a tus archivos</p><h2>Mis documentos</h2><p>Cuando recibas la invitación de <strong>montanaempresasoficial@gmail.com</strong>, inicia sesión con el mismo correo autorizado para ver tu carpeta individual. El acceso se verifica en Google Drive, no en esta página.</p><div class="portal-actions"><a class="btn" href="https://drive.google.com/drive/shared-with-me" target="_blank" rel="noopener noreferrer">Abrir documentos compartidos ↗</a></div><p class="download-note">Busca la carpeta de Montana Empresas Oficiales compartida contigo. Abre el documento y utiliza la opción de descarga de Google Drive. Si no tienes una cuenta de Google compatible, solicita una alternativa segura por el correo oficial.</p><hr style="border:0;border-top:1px solid #57402e;margin:24px 0">
+<form class="portal-link" id="privateLinkForm"><label for="folderLink">¿Recibiste el enlace a tu carpeta individual?</label><p class="fine">Pega únicamente el enlace de Google Drive que te enviamos. No se almacena ni se envía a Montana.</p><input id="folderLink" type="url" placeholder="https://drive.google.com/drive/folders/..." required maxlength="500" autocomplete="off" spellcheck="false"><div class="portal-actions"><button class="btn secondary" type="submit">Abrir mi carpeta privada ↗</button></div><p id="folderMessage" class="msg" role="status" aria-live="polite"></p><noscript><p class="fine">Si JavaScript está desactivado, abre el enlace desde el correo de invitación.</p></noscript></form></article>
+<article class="panel"><p class="eyebrow">Cómo funciona</p><h2>Tu acceso en 3 pasos</h2><ol class="help"><li>Envía tu preaplicación gratuita y conserva la referencia.</li><li>Tras la revisión de tu solicitud desde el 7 de enero, recibe la invitación individual cuando haya documentos disponibles.</li><li>Inicia sesión en Google con el correo autorizado. Consulta o descarga únicamente los archivos que se hayan compartido contigo.</li></ol><p class="trustline">No pedimos contraseñas, códigos de acceso, tarjetas ni datos bancarios. No se comparte el panel administrativo.</p><a class="btn secondary" href="./#solicitud">Preaplicar gratis</a></article></div></div></section>
+<section class="section"><div class="wrap"><div class="section-head"><p class="eyebrow">Expediente digital</p><h2>Documentos disponibles según tu servicio</h2><p>Estos apartados describen los archivos que podrás recibir. La disponibilidad depende del estado real de tu expediente.</p></div><div class="doc-grid">
+<article class="doc-item"><span>01 · INFORMACIÓN</span><h3>Estado y comunicaciones</h3><p>Confirmaciones y actualizaciones de tu solicitud.</p></article>
+<article class="doc-item"><span>02 · PRESUPUESTOS</span><h3>Cotizaciones</h3><p>Desglose de servicios y descuento confirmado, sin cobros anticipados.</p></article>
+<article class="doc-item"><span>03 · ACUERDOS</span><h3>Contratos</h3><p>Acuerdos revisados y aprobados para tu servicio.</p></article>
+<article class="doc-item"><span>04 · FACTURACIÓN</span><h3>Facturas y comprobantes</h3><p>Solo documentos emitidos cuando corresponda; ningún sistema de pagos está habilitado.</p></article>
+<article class="doc-item"><span>05 · ARCHIVOS</span><h3>Documentos y certificados</h3><p>Copias de documentos y comprobantes oficiales disponibles.</p></article>
+<article class="doc-item"><span>06 · CONTINUIDAD</span><h3>Renovaciones</h3><p>Recordatorios y documentación de renovación de tus servicios.</p></article>
+</div></div></section>
+<section class="section" id="ayuda"><div class="wrap"><div class="panel"><p class="eyebrow">Atención al cliente</p><h2>¿Necesitas ayuda con tu acceso?</h2><p class="muted">Si no encuentras tu carpeta, verifica que has iniciado sesión con el correo que autorizamos. Escríbenos indicando solamente tu referencia para que podamos ayudarte. No incluyas contraseñas ni documentos sensibles en el correo.</p><div class="portal-actions"><a class="btn" href="mailto:montanaempresasoficial@gmail.com?subject=Ayuda%20con%20mi%20expediente%20Montana">Contactar soporte</a><a class="btn secondary" href="privacidad.html">Aviso de privacidad</a></div></div></div></section></main>
+<footer><div class="wrap">© Montana Music Production LLC · Montana Empresas Oficiales · <a href="./">Servicios empresariales</a> · <a href="privacidad.html">Privacidad</a></div></footer>
+<script>
+(() => {
+ const form=document.getElementById('privateLinkForm'),input=document.getElementById('folderLink'),msg=document.getElementById('folderMessage');
+ form.addEventListener('submit',event=>{
+  event.preventDefault();msg.textContent='';
+  try {
+   const u=new URL(input.value.trim());
+   const m=u.pathname.match(/^\/drive\/(?:u\/\d+\/)?folders\/([A-Za-z0-9_-]{10,200})\/?$/);
+   if(u.protocol!=='https:'||u.hostname!=='drive.google.com'||u.port||u.username||u.password||!m)throw Error('enlace');
+   const dest=new URL('https://drive.google.com/drive/folders/'+m[1]);
+   const resourcekey=u.searchParams.get('resourcekey');if(resourcekey&&/^[A-Za-z0-9_-]{1,200}$/.test(resourcekey))dest.searchParams.set('resourcekey',resourcekey);
+   input.value='';msg.textContent='Abriendo Google Drive. El permiso se verificará allí.';
+   window.location.assign(dest.href);
+  }catch {msg.textContent='El enlace no parece ser una carpeta válida de Google Drive. Comprueba el enlace enviado desde el correo oficial.';}
+ });
+})();
+</script></body></html>
